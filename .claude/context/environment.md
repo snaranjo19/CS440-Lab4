@@ -23,9 +23,10 @@ row 3   .     -1      .     +10
 - Actions: up, down, left, right.
 - Moving into a wall (off the grid) leaves the robot where it is.
 - The obstacle at `(1,1)` is impassable. Moving into it is assumed to behave like a wall (robot stays put).
+- The positions `(3,3)` and `(3,1)` are terminal. Entering either one ends the episode, so no further action is taken from it. The start `(0,0)` and all other cells are non-terminal.
 
 ## Still unspecified
 
-Ask before assuming: whether `(3,3)` and/or `(3,1)` are terminal, whether transitions are stochastic, and whether a reward is given on entering a cell or on leaving it.
+Whether transitions are stochastic, and whether a reward is given on entering a cell or on leaving it.
 
 These grid values are fixed by the assignment. Keep them defined in one place in code.

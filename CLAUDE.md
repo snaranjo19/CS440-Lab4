@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 CS440 Lab 4: apply **context engineering strategies** (from lecture) to a vacuum-robot reinforcement learning environment. The lab requires two strategies:
 
 - **Strategy 1 — Write: Persistent Memory Architecture** — *implemented.* This file stays small and always loaded. Detailed context lives in `.claude/context/` and is injected on demand (see below).
-- **Strategy 4 — Isolation via Sub-Agents** — *not started.* Do not set up sub-agents or agent definitions until asked.
+- **Strategy 4 — Isolation via Sub-Agents** — *implemented.* Read-only sub-agents in `.claude/agents/`: `environment-reviewer` (grid/rewards/consistency review) and `rl-researcher` (missing Q-learning design decisions). Delegate matching tasks to them; they see only their own prompt and task text, not this conversation.
 
 ## Dynamic context loading
 
@@ -27,7 +27,7 @@ Keep detail in those files, not here. When a decision is made or an open questio
 ## Constraints
 
 - **Do not implement Q-learning, any learning algorithm, or the vacuum robot/agent.** Those are reserved for a future lab.
-- Work on Strategy 1 only until told to start Strategy 4.
+- Sub-agents are read-only (`tools: Read, Grep, Glob`). Do not give them Edit, Write or Bash.
 - The grid values are fixed by the assignment. Do not change them.
 
 ## Coding conventions

@@ -15,7 +15,6 @@ Do not pick values for these on your own. Ask the user, then record the answer h
 - Learning rate (alpha) and discount factor (gamma)
 - Exploration strategy (e.g. epsilon-greedy) and its schedule
 - Number of episodes and maximum steps per episode
-- Whether `(3,3)` and/or `(3,1)` end an episode
 - Whether transitions are deterministic
 - Reward timing: on entering a cell or on leaving it
 - Q-value initialization and how a learned policy is evaluated or reported
@@ -23,3 +22,5 @@ Do not pick values for these on your own. Ask the user, then record the answer h
 ## Environment facts that are settled
 
 Actions are up/down/left/right, and moving into a wall leaves the robot in place (see `environment.md`).
+
+Terminal cells: `(3,3)` (+10) and `(3,1)` (-1) are terminal. Entering either one ends the episode. This is defined in `environment.md`; do not list it as open.
