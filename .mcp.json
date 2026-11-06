@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cs440-lab4-context": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp>=1.0,<2",
+        "python",
+        "${CLAUDE_PROJECT_DIR}/scripts/mcp_server.py"
+      ]
+    }
+  }
+}
