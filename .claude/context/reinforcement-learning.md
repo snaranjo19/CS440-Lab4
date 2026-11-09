@@ -4,6 +4,11 @@
 
 Nothing RL-related is implemented, and nothing should be in this lab. Q-learning and the vacuum robot (the agent) are reserved for a future lab. Do not write a Q-table, an update rule, a training loop or an agent class unless the user explicitly says that lab has started.
 
+## Project tooling
+
+- `.claude/skills/q-learning/SKILL.md` contains project-specific guidance for Q-learning questions and future implementation requests. It is instruction material, not executable RL code, and does not override the restriction above.
+- `.mcp.json` registers the read-only `cs440-lab4-context` MCP server. Its tools expose project guidance and specifications only; they do not train or run an agent.
+
 ## Future goal
 
 A vacuum robot learns, by Q-learning, to move from the start `(0,0)` to the +10 cell at `(3,3)`, ideally avoiding the -1 cell at `(3,1)` and the obstacle at `(1,1)`. The grid, actions and rewards are in `environment.md`.
